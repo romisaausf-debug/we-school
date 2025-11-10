@@ -1,0 +1,72 @@
+.bac{
+    background:linear-gradient( to bottom,rgb(10, 5, 18),rgb(11, 11, 49));
+    height: 730px;
+}
+.header{
+    display: flex;
+}
+.head{
+    color: white;
+    margin-right: 900px;
+    margin-left: 10px;
+}
+.link{
+   padding: 20px;
+   padding-right: 15px;
+}
+.r{
+    background-image: url(photo/image.jpg);
+    
+   height: 300px;
+}
+.head2{
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    color: white;
+}
+.p{
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    color: white;
+}
+.cards{
+    margin-top: 10px;
+    color: white;
+}
+.cards1{
+    display:inline-flex;
+}
+.cards2{
+    display:inline-flex;
+}
+.card2{
+    margin-left: 40px;
+    background-color: rgb(23, 23, 69);
+    border-radius: 10px;
+}
+.card1{
+    margin-left: 10px;
+    background-color: rgb(75, 11, 61);
+    border-radius: 10px;
+}
+.card3{
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: rgb(75, 11, 61);
+    border-radius: 10px;
+}
+.card4{
+    margin-top: 10px;
+    margin-left: 40px;
+    background-color: rgb(23, 23, 69);
+    border-radius: 10px;
+}
+.foot{
+    color: white;
+    margin-left: 10px;
+}
+.but{
+    display: flex;
+}

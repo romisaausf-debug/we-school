@@ -1,0 +1,120 @@
+.bac{
+    background:linear-gradient(to bottom, black,#130255fb);
+}
+.header {
+    display: flex;
+    color: white;
+}
+.header h1{
+    margin-left: 50px;
+    margin-right: 900px;
+}
+.link {
+    padding: 20px; 
+}
+.to{
+    display: flex;
+}
+.for1{
+    color: white;
+    margin-bottom: 10px;
+    align-items: center;
+    
+}
+.f{
+    color: blue;
+    margin-left: 40px;
+}
+.for1 label{
+    display: block;
+    margin-left: 9px;
+    margin-bottom: 10px;
+    margin-top: 10px;   
+
+}
+.for1 input{
+    display: block;
+    color: black;
+    margin-bottom: 10px;
+    margin-top: 10px;   
+}
+.li{
+    display: flex;
+}
+.for2{
+    margin-left: 400px;
+    color: white;
+    margin-bottom: 10px;
+    align-items: center;
+   
+}
+.for2 label{
+    display: block;
+    margin-bottom:10px;
+   
+   margin-top: 10px;
+
+}
+.for2 input{
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+    margin-top: 10px;
+
+}
+.c{
+    display: flex;
+}
+.Course{
+    align-items: center;
+    color: white;
+    
+    
+}
+.Course select{
+    appearance: none;
+    width: 300px;
+    height: 20px;
+    background-color: transparent;
+    display: block;
+    color: white;
+
+ }
+ .sel{
+    color: white;
+    margin-left: 10px;
+ }
+ .sel2{
+    color: white;
+    margin-top: 5px;
+    margin-left: 10px;
+ }
+ .end{
+    color: white;
+    margin-left: 10px;
+ }
+ .end textarea{
+    height: 50px;
+ }
+ .button{
+    display: flex;
+    margin-top: 5px;
+ }
+
+ .bu{
+    color: white;
+    border-radius: 6px;
+    margin-left: 10px;
+    width: 120px;
+ }
+ .bu2{
+    color: white;
+    background-color: transparent;
+    border-color:rgb(43, 43, 249) ;
+    border-radius: 6px;
+    margin-left: 5px;
+ }
+ .foot{
+    color: white;
+    margin-left: 10px;
+ }

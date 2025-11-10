@@ -1,0 +1,78 @@
+.bac{
+    background: linear-gradient( to bottom,black,#0e022a);
+    height: 700px;
+}
+.link{
+    color: white;
+    list-style-type:none;
+}
+
+.header{
+    display: flex;
+}
+.header h1{
+    margin-left: 400px;
+    margin-right: 500px;
+   
+}
+.head{
+    color: white;
+    margin-left: 400px;
+}
+.for{
+    color: white;
+    background-color: rgb(1, 1, 31);
+    width: 450px;
+    margin-left: 400px;  
+    height: 350px;
+    border-color:rgb(10, 10, 60) ;
+    border-radius: 10px;
+}
+.for label{
+   display: block;
+   margin: 10px auto;
+   margin-left: 12px;
+   margin-bottom: 10px;
+
+}
+.for input{
+    display: block;
+    margin-left: 12px;
+    border-color:grey;
+    color: black;   
+    width: 365px;
+}
+
+.bot{
+    width:365px ;
+}
+.dis{
+    display: flex;
+}
+.img{
+    overflow: hidden;
+    margin: 20px;
+    margin-bottom: 20px;
+    display: block;
+
+}
+.card{
+    margin-left: 10px;
+    color: white;
+    background-color:rgb(2, 2, 32) ;
+    border-radius: 7px;
+   width: 450px;
+   height: 350px;  
+}
+.card h3{
+    margin: 0;
+    line-height: 1.2;
+}
+.row{
+    display: flex;
+}
+.card p{
+     margin: 0px;
+
+}
+

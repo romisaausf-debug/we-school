@@ -1,0 +1,66 @@
+.bac{
+    background:linear-gradient(to bottom, black,#171744);
+    height: 600px;
+}
+.header{
+    display: flex;
+}
+.header h1{
+    margin-left: 50px;
+    margin-right: 950px;
+}
+.link {
+    padding: 20px;  
+}
+.for{
+    background-color: rgb(5, 5, 33);
+    width: 400px;
+    margin: auto;
+    height: 270px;
+    border-color:rgb(10, 10, 60) ;
+    border-radius: 10px;
+}
+.for h1{
+    margin-left:9px ;
+}
+.for label{
+   display: block;
+   margin: 10px auto;
+   margin-left: 9px;
+
+}
+.for input{
+    display: block;
+    margin: 10px auto;
+    margin-left: 15px;
+    background-color: transparent;
+    border-color:grey;
+    color: white;   
+    width: 365px;
+}
+.for button{
+    color: white;
+    background-color: rgb(55, 55, 204);
+    border: none;
+    border-radius: 8px;
+    margin-left: 9px;
+    width: 50px;
+    height: 30px;
+}
+.p{
+   display: flex;
+}
+.p p{
+    color: white;
+    margin-left: 9px;
+
+}
+.p a{
+    padding-top: 15px;
+    color: blue;
+}
+.foot {
+    color: white;
+    margin-left: 50px;
+    
+}
